@@ -1,8 +1,8 @@
 {
-  "version": "1.10.29",
+  "version": "1.10.32",
   "bundle": "bundle.json.gz",
-  "sha256": "44bd2446c91321edb0d25dd5b1c19550f7acdbe157ebaf52b60988670c00874e",
-  "sig": "cV4kkKMGPnxl8lI9cZunxoRR2KX/UPjL7uF6DKsfrgXho1NRzpD+ZGzHKvh1J+g3PVcUuQfIPZRX4rnnjWJxCg==",
-  "notes": "Wallet settings keep saved numbers; deleted wallets rejected",
-  "released_at": "2026-11-26T16:34:03.841Z"
+  "sha256": "0145dfac526ed692e206114c23324f211bd291e57c4abaae2d8f4b6c98d4da29",
+  "sig": "65ehe+CuPlqjMeN18heyOGqkVEQyY3kUrUUzyaTdFdvujuUSwAZ5Z+rdN2m7M22vjV6RiHE0YtAkw5I5VJaQDg==",
+  "notes": "",
+  "released_at": "2026-11-29T00:00:56.501Z"
 }
