@@ -1,8 +1,8 @@
 {
-  "version": "1.10.37",
+  "version": "1.10.38",
   "bundle": "bundle.json.gz",
-  "sha256": "92d068773ef72d8c6b9e92a95161c45788fca4c8c68319d306fb05e8d5217f66",
-  "sig": "Z72ggxtjgWipB/eS88ViGyOrJHK+0bEqMaUKcDq0Ls7YC/L6roZLv3SJdN0MfeuKTBU7s0jMuolEa8t6QJt7Cw==",
+  "sha256": "b2adae94a58f6642a84ba47739fe6791879e674cec2e124913968cb00af0d511",
+  "sig": "ILnjUNkAj0ypLrwp81t7DPo+UqZpKU/4Vuu+NK7zQM6QNmY0KvxZJOHdM2ElJUypaPSuxIKQWHHiieDULaF1BA==",
   "notes": "",
-  "released_at": "2026-11-29T02:09:11.837Z"
+  "released_at": "2026-11-29T20:26:52.032Z"
 }
