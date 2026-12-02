@@ -1,8 +1,8 @@
 {
-  "version": "1.10.47",
+  "version": "1.10.48",
   "bundle": "bundle.json.gz",
-  "sha256": "e36b92b85d37835ccb91350886652f2b1c6bb71786ed3b4256538bb146d4dd37",
-  "sig": "5rz22Q16yl6JoAcIMIwUgII5Vainplle/dltXr5ziy7r7Jl1FsP1yc4ZxX0lAhtL35syttWf7ecQZCULTMsnDA==",
-  "notes": "",
-  "released_at": "2026-11-30T01:02:59.305Z"
+  "sha256": "62d58fd9a6da91ebeecc26b1ec41a6aba895c11f699562fad7883fec2a85d176",
+  "sig": "4ziFk54Kl5BtnUQ8YbbiM366h7ABPHUUd5Z5nWdAtyLAagYH51zDU3FvXgGvloFkrSSLXkKy6cQqR3RPvwwHBg==",
+  "notes": "رسوم توصيل إلزامية + إضافة على الدلفري + إصلاح واتساب + فتح الدرج + أرقام مصر",
+  "released_at": "2026-12-02T18:17:21.321Z"
 }
