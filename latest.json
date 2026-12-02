@@ -1,8 +1,8 @@
 {
-  "version": "1.10.49",
+  "version": "1.10.50",
   "bundle": "bundle.json.gz",
-  "sha256": "c0b434bf946c602856c9aabe8d5474763def03af7472d5c1bd3e95010f724675",
-  "sig": "LLS7LLpccc+P8/T6s+55cT96FSpnkGbV6/EdJRso/2BTnAE3CkLiyEBquRLfgpJknW95OQdGianT/g+aON2wCQ==",
-  "notes": "أزرار الدفع ثابتة أسفل السلة + علامة إضافة على تذكرة المطبخ",
-  "released_at": "2026-12-02T18:41:52.725Z"
+  "sha256": "cb2c03915f6744c89b0258072da58e17a7700e149c48f2d932f9abfa9b555816",
+  "sig": "TId2GiQytSfAGDIeahvTmRFzCsTIYwyWJfd151QORUH0/fquqDGyHw8vSPeqQEJ7OWoPckdxEXBdm0TF/yPUDQ==",
+  "notes": "زر إرسال للمطبخ لطلبات المنيو + رقم للاستلام P",
+  "released_at": "2026-12-02T19:50:45.963Z"
 }
