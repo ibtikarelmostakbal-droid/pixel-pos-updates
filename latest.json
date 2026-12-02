@@ -1,8 +1,8 @@
 {
-  "version": "1.10.51",
+  "version": "1.10.52",
   "bundle": "bundle.json.gz",
-  "sha256": "52e4f15951cb0e7e03eb4bee92a859cdcd46c6aaebd58f507eb2a407ee6ad980",
-  "sig": "ZqXazbVrhBtgO/cWRA+0RduatIZD33BCqCmM4/mkYN0K0Gv9qXmPHwZJH7leWYQtYY9aciZeMLuCt1kaXTOsDg==",
-  "notes": "رسائل حالة الطلب للزبون + تنبيه صوتي للطلبات",
-  "released_at": "2026-12-02T20:07:51.906Z"
+  "sha256": "a1e75da92a2832d466e8dc7fc939a5576b4c52e77d4d7416e7b89a38dd3cd5e2",
+  "sig": "c7ZxzH1w9rpDPebDWSS/XBU0JEPLClyQzc77++U7aNbAJPdnWWVLbAR7uDifAakd68siyy0/32AevqyAVHyADg==",
+  "notes": "تكاليف وأرباح، ذمم، موظفون ورواتب، مشتريات ومخزون، مصاريف ثابتة وأصول، تقرير الأصناف الكامل",
+  "released_at": "2026-12-02T21:00:13.890Z"
 }
