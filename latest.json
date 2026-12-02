@@ -1,8 +1,8 @@
 {
-  "version": "1.10.50",
+  "version": "1.10.51",
   "bundle": "bundle.json.gz",
-  "sha256": "cb2c03915f6744c89b0258072da58e17a7700e149c48f2d932f9abfa9b555816",
-  "sig": "TId2GiQytSfAGDIeahvTmRFzCsTIYwyWJfd151QORUH0/fquqDGyHw8vSPeqQEJ7OWoPckdxEXBdm0TF/yPUDQ==",
-  "notes": "زر إرسال للمطبخ لطلبات المنيو + رقم للاستلام P",
-  "released_at": "2026-12-02T19:50:45.963Z"
+  "sha256": "52e4f15951cb0e7e03eb4bee92a859cdcd46c6aaebd58f507eb2a407ee6ad980",
+  "sig": "ZqXazbVrhBtgO/cWRA+0RduatIZD33BCqCmM4/mkYN0K0Gv9qXmPHwZJH7leWYQtYY9aciZeMLuCt1kaXTOsDg==",
+  "notes": "رسائل حالة الطلب للزبون + تنبيه صوتي للطلبات",
+  "released_at": "2026-12-02T20:07:51.906Z"
 }
