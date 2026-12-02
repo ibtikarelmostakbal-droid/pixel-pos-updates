@@ -1,8 +1,8 @@
 {
-  "version": "1.10.48",
+  "version": "1.10.49",
   "bundle": "bundle.json.gz",
-  "sha256": "62d58fd9a6da91ebeecc26b1ec41a6aba895c11f699562fad7883fec2a85d176",
-  "sig": "4ziFk54Kl5BtnUQ8YbbiM366h7ABPHUUd5Z5nWdAtyLAagYH51zDU3FvXgGvloFkrSSLXkKy6cQqR3RPvwwHBg==",
-  "notes": "رسوم توصيل إلزامية + إضافة على الدلفري + إصلاح واتساب + فتح الدرج + أرقام مصر",
-  "released_at": "2026-12-02T18:17:21.321Z"
+  "sha256": "c0b434bf946c602856c9aabe8d5474763def03af7472d5c1bd3e95010f724675",
+  "sig": "LLS7LLpccc+P8/T6s+55cT96FSpnkGbV6/EdJRso/2BTnAE3CkLiyEBquRLfgpJknW95OQdGianT/g+aON2wCQ==",
+  "notes": "أزرار الدفع ثابتة أسفل السلة + علامة إضافة على تذكرة المطبخ",
+  "released_at": "2026-12-02T18:41:52.725Z"
 }
