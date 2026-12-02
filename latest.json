@@ -1,8 +1,8 @@
 {
-  "version": "1.10.53",
+  "version": "1.10.54",
   "bundle": "bundle.json.gz",
-  "sha256": "24778be4b39bc9e6932bd0df8d12972c1284ad1673721eb090d246f4effa25eb",
-  "sig": "9VTnO0QfoYI3NniAHNjZCUH7zUN7ZOmeH9dWMOvHnXGz+vCxZbF8sDFLr4OA83aDRw7QlTcPP0y6KQTHtZPyCQ==",
-  "notes": "تقرير كامل Excel وPDF عند إغلاق الشيفت، إرسال بالإيميل، تقرير فترة كامل",
-  "released_at": "2026-12-02T21:12:44.504Z"
+  "sha256": "4e09b058a20a8a071268a347d80b419be51e80094eedb1a04c789e835dc900bd",
+  "sig": "k9HXP9Flx9+FQaA4vYJuopauqlblbWoBMjKrJ7XDON8r2QRq6+CKDeDIldOElrx7gQ6h4wOMYhHLsmcS5S+TAA==",
+  "notes": "إرسال التقرير بالإيميل بصمت عند الإغلاق، إخفاء تبويبات المحاسبة عن غير المالك",
+  "released_at": "2026-12-02T21:25:28.837Z"
 }
