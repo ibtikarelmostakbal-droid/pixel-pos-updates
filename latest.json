@@ -1,8 +1,8 @@
 {
-  "version": "1.10.54",
+  "version": "1.10.55",
   "bundle": "bundle.json.gz",
-  "sha256": "4e09b058a20a8a071268a347d80b419be51e80094eedb1a04c789e835dc900bd",
-  "sig": "k9HXP9Flx9+FQaA4vYJuopauqlblbWoBMjKrJ7XDON8r2QRq6+CKDeDIldOElrx7gQ6h4wOMYhHLsmcS5S+TAA==",
-  "notes": "إرسال التقرير بالإيميل بصمت عند الإغلاق، إخفاء تبويبات المحاسبة عن غير المالك",
-  "released_at": "2026-12-02T21:25:28.837Z"
+  "sha256": "df50dd651fe23e2d21e5e40ada9f73e81054f15261afaf069ce9170ca1eb68d8",
+  "sig": "71WhsuZJGWVpGk2zq3PCEEazurVM193feKVkIMfgEX8yH/TniT6FcRkBLU1O3S+QA7B+D7wMQeyerJn61CiIDw==",
+  "notes": "إصلاح ظهور نوافذ الإدخال خلف نوافذ الموظفين والذمم والمشتريات، توزيع المكافآت والخصومات على أيام الشهر",
+  "released_at": "2026-12-03T00:07:25.151Z"
 }
