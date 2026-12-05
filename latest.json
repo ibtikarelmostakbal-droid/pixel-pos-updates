@@ -1,8 +1,8 @@
 {
-  "version": "1.10.56",
+  "version": "1.10.57",
   "bundle": "bundle.json.gz",
-  "sha256": "ecb56cf7d117f8b8b97210aa85739b6ae86c9ef67b57ba656443b6bfc9237f0b",
-  "sig": "Uv7USlq8dQQpZH5nujjDX1RH0E4GDr5XT7z86M0VMQXmjrmKWDrOgoLzW1B/BAjfctdS5BC5YadnQtCGHbFuBA==",
-  "notes": "زر استلام الطلب وإيقاف التنبيه + زر تم التحضير",
-  "released_at": "2026-12-03T21:57:36.231Z"
+  "sha256": "3a156539a0e005e948bed3d65d33e27f76e749331a93588916054f450eb859cf",
+  "sig": "h9hM+sMOnKOwxl+YvbVTin2PC0DzLVtVIBTxzjGi40Gux6wps8NSH4coFSbsyPke4iR83WvSUPa8/mjLIdXqCA==",
+  "notes": "قص تذكرة المطبخ والفاتورة حسب الطول + كلمة تيك أواي في الطلب الذاتي",
+  "released_at": "2026-12-05T18:04:13.545Z"
 }
