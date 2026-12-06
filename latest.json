@@ -1,8 +1,8 @@
 {
-  "version": "1.10.57",
+  "version": "1.10.58",
   "bundle": "bundle.json.gz",
-  "sha256": "3a156539a0e005e948bed3d65d33e27f76e749331a93588916054f450eb859cf",
-  "sig": "h9hM+sMOnKOwxl+YvbVTin2PC0DzLVtVIBTxzjGi40Gux6wps8NSH4coFSbsyPke4iR83WvSUPa8/mjLIdXqCA==",
-  "notes": "قص تذكرة المطبخ والفاتورة حسب الطول + كلمة تيك أواي في الطلب الذاتي",
-  "released_at": "2026-12-05T18:04:13.545Z"
+  "sha256": "7a26b3c2f11b39e9b7fcbaa4315a785bad72f5cef366b46bf7bff09b4a2c3864",
+  "sig": "5EfI+e7nrUMsnatuGFBdJAQApPKHh+FxEfOoUfVaKC5XF01TDU01P59HiUMXI3YWXm3mnG3dx8hmrZ0B1fOJBQ==",
+  "notes": "تصفير بيانات التجربة",
+  "released_at": "2026-12-06T02:37:01.172Z"
 }
