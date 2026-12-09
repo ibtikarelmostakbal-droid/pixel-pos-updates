@@ -1,8 +1,8 @@
 {
-  "version": "1.10.58",
+  "version": "1.10.59",
   "bundle": "bundle.json.gz",
-  "sha256": "7a26b3c2f11b39e9b7fcbaa4315a785bad72f5cef366b46bf7bff09b4a2c3864",
-  "sig": "5EfI+e7nrUMsnatuGFBdJAQApPKHh+FxEfOoUfVaKC5XF01TDU01P59HiUMXI3YWXm3mnG3dx8hmrZ0B1fOJBQ==",
-  "notes": "تصفير بيانات التجربة",
-  "released_at": "2026-12-06T02:37:01.172Z"
+  "sha256": "304c25581b1651389633dc9149d935041b0ed0e8820167c2598fe51a99236523",
+  "sig": "oJFTtPXkJcIT5vWHYPQ9+wOnyJoSXS03HvXDBSTaPuo3m0IRneC4tAtu4zcJaRvyNIjqCKG94kejpr6eOWieAw==",
+  "notes": "إصلاح فقدان مفتاح الترخيص",
+  "released_at": "2026-12-09T23:14:51.692Z"
 }
