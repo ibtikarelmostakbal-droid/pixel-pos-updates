@@ -1,8 +1,8 @@
 {
-  "version": "1.10.59",
+  "version": "1.10.60",
   "bundle": "bundle.json.gz",
-  "sha256": "304c25581b1651389633dc9149d935041b0ed0e8820167c2598fe51a99236523",
-  "sig": "oJFTtPXkJcIT5vWHYPQ9+wOnyJoSXS03HvXDBSTaPuo3m0IRneC4tAtu4zcJaRvyNIjqCKG94kejpr6eOWieAw==",
-  "notes": "إصلاح فقدان مفتاح الترخيص",
-  "released_at": "2026-12-09T23:14:51.692Z"
+  "sha256": "9c76671527e4300d43fbf33e8cd274b25af225a99181ee76f46a0bf58bc51244",
+  "sig": "fYsmngeta8rr1vuy6dPr417uo22V0+eAuUitmSTeSe/nfwiM404W0Au26ccq445AJ3n+cwTzlp38LkcoIH/2Cg==",
+  "notes": "تثبيت حجم الواجهة وترقيم الدلفري بعد منتصف الليل",
+  "released_at": "2026-12-22T13:06:48.944Z"
 }
