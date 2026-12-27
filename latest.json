@@ -1,8 +1,8 @@
 {
-  "version": "1.10.60",
+  "version": "1.10.61",
   "bundle": "bundle.json.gz",
-  "sha256": "9c76671527e4300d43fbf33e8cd274b25af225a99181ee76f46a0bf58bc51244",
-  "sig": "fYsmngeta8rr1vuy6dPr417uo22V0+eAuUitmSTeSe/nfwiM404W0Au26ccq445AJ3n+cwTzlp38LkcoIH/2Cg==",
-  "notes": "تثبيت حجم الواجهة وترقيم الدلفري بعد منتصف الليل",
-  "released_at": "2026-12-22T13:06:48.944Z"
+  "sha256": "99f1364ebd7a22680ab941aa34a250e04a28c25ac9da7cf868acbe6431b9031e",
+  "sig": "Ryr3l5vuLcbZqbYeLBZL7Cp2ybt/BjXpt8y7B6GkqsExwj0orAsKqixz/kgaPsRagrGgFyFpXN9/NwpezMoUCQ==",
+  "notes": "ملاحظة الطلب والنوع على الفاتورتين وزر تم الاستلام",
+  "released_at": "2026-12-27T17:04:34.861Z"
 }
