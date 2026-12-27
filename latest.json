@@ -1,8 +1,8 @@
 {
-  "version": "1.10.61",
+  "version": "1.10.62",
   "bundle": "bundle.json.gz",
-  "sha256": "99f1364ebd7a22680ab941aa34a250e04a28c25ac9da7cf868acbe6431b9031e",
-  "sig": "Ryr3l5vuLcbZqbYeLBZL7Cp2ybt/BjXpt8y7B6GkqsExwj0orAsKqixz/kgaPsRagrGgFyFpXN9/NwpezMoUCQ==",
-  "notes": "ملاحظة الطلب والنوع على الفاتورتين وزر تم الاستلام",
-  "released_at": "2026-12-27T17:04:34.861Z"
+  "sha256": "4f4ba8a1e02cf13638ea64ff0edadabf12e76b31417cce8d15374ed38ed5e831",
+  "sig": "VIHrBZC5L8h+52RGB85+4wZeEsVZbRaB0Ujo5W33IboVm+PUFrGG4pBwd8XWZnYPFH0N5l3GZlNOlLNCijFvCQ==",
+  "notes": "رقم الدلفري والتيك أوي على فاتورة الحساب وخانة ملاحظات الطلب",
+  "released_at": "2026-12-27T18:53:11.950Z"
 }
